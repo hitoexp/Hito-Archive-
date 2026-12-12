@@ -165,4 +165,6 @@ function App() {
   const path = window.location.pathname.replace(/^\/+|\/+$/g, '')
   if (path === 'admin') return <Admin/>
   if (!path) return <div className="home-page"><Header/><main className="home-hero"><span className="kicker">A PRIVATE COLLECTION OF MOMENTS</span><h1>Some nights<br/>become <em>memories.</em></h1><p>HITO crea momentos que merecen quedarse.</p><a className="button orange" href="/admin">ADMIN ACCESS <ArrowUpRight size={16}/></a></main><footer className="footer"><div className="brand footer-brand">HITO<span>.</span></div><p>YOU HAD TO BE THERE.</p></footer></div>
-  return <PublicGallery slug={path}/>
+  return <PublicGallery slug={path}/> }
+
+createRoot(document.getElementById('root')).render(<App/>)
